@@ -2,7 +2,14 @@ Tell me what happened so I can fix it. Issues are filed on "the Lighthouse proje
 
 Don't forget to check out the [[troubleshooting]] section of frequently asked questions.
 
-Now, steps to make an awesome bug report:
+h2. Open tickets:
+
+<span style="display:none" id="lighthouse-parameters"  account="sod" query="state:open">0f6526eb3cde8a2842b2eb9af7865e140b9b989a</span>
+<div><script src="http://github.com/Caged/lighthouse-badge/tree/master/src/lighthouse-badge.js?raw=true"</script></div>
+
+h2. Submitting a ticket
+
+Steps to make an awesome bug report:
 
 # Run @rake test@ in the will_paginate directory. (You will need SQLite3.) Copy the output if there are failing tests.
 # Register on Lighthouse to create a new ticket.
