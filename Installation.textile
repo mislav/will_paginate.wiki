@@ -57,7 +57,7 @@ That will always load the latest installed version of the gem. If you want to ha
 gem 'will_paginate', '2.3.11'
 gem 'will_paginate', '>= 2.3.11'
 gem 'will_paginate', '~> 2.3.11' # this will load any 2.3.x version
-                                # (greater or equal to 2.3.11), but not 2.4 or 3.x
+                                 # (greater or equal to 2.3.11), but not 2.4 or 3.x
 
 # finally, load the library
 require 'will_paginate'</code></pre>
