@@ -93,7 +93,7 @@ h2. Export from GitHub as tarballs
 Here is the download link for the "latest state of the will_paginate master branch":http://github.com/mislav/will_paginate/tarball/master (.tar.gz archive). You can extract it into "vendor/plugins" directory manually (and rename it to "will_paginate"), or you could paste this in the console on a -nix system (requires _wget_):
 
 <pre><code>$ mkdir vendor/plugins/will_paginate
-wget -nv http://github.com/mislav/will_paginate/tarball/master -O- | \
+$ wget -nv http://github.com/mislav/will_paginate/tarball/master -O- | \
   tar xzv -C vendor/plugins/will_paginate --strip 1
 </code></pre>
 
