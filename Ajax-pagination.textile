@@ -64,7 +64,7 @@ document.observe("dom:loaded", function() {
     img.src = '/images/spinner.gif'
 
     function createSpinner() {
-      new Element('img', { src: img.src, 'class': 'spinner' })
+      return new Element('img', { src: img.src, 'class': 'spinner' })
     }
 
     container.observe('click', function(e) {
