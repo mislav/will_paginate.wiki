@@ -21,7 +21,7 @@ h2. Using Rails 2.1 gem dependencies
 To enable the library your Rails 2.1 (or greater) project, use the @gem@ configuration method in "config/environment.rb"
 
 <pre><code>Rails::Initializer.run do |config|
-  config.gem 'mislav-will_paginate', :version => '~> 2.3.4', :lib => 'will_paginate', 
+  config.gem 'mislav-will_paginate', :version => '~> 2.2.3', :lib => 'will_paginate', 
     :source => 'http://gems.github.com'
 end
 </code></pre>
