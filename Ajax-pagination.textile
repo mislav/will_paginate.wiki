@@ -34,7 +34,7 @@ Let's suppose you have a search box and you want to paginate search results. The
 
 First of all, make sure your controller responds to Ajax requests by updating the "results" DIV:
 
-<pre><code># app/cotrollers/posts_controller.rb
+<pre><code># app/controllers/posts_controller.rb
 
 def index
   @posts = Post.paginate :page => params[:page]
@@ -43,7 +43,9 @@ def index
     format.html
     format.js {
       render :update do |page|
-        page.replace_html 'results', :partial => 'search_results'
+        # 'page.replace' will replace full "results" block...works for this example
+        # 'page.replace_html' will replace "results" inner html...useful elsewhere
+        page.replace 'results', :partial => 'search_results'
       end
     }
   end
