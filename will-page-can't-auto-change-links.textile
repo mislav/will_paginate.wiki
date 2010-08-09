@@ -1,0 +1,15 @@
+Hello,
+This pro is good,but i try to use this and write a route 
+
+at config/routes.rb
+
+map.connect ':controller/:action/page/:page'
+
+it is must be create link like 
+
+site/list/page/2 
+but the link alway ?page=2
+
+how do i fiex this..
+
+think you
