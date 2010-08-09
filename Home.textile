@@ -1,6 +1,6 @@
 Pagination is just limiting the number of records displayed. Why should you let it get in your way while developing, then? This library makes magic happen. Did you ever want to be able to do just this on a model:
 
-<pre><code>@posts = Post.paginate :page => 1, :order => 'created_at DESC'
+<pre><code>@posts = Post.paginate :page => params[:page], :order => 'created_at DESC'
 </code></pre>
 
 … and then render the page links with a single view helper? Well, now you can.
