@@ -26,7 +26,7 @@ To enable the library your Rails 2.1 (or greater) project, use the @gem@ configu
 end
 </code></pre>
 
-To install this gem (and all other missing gem dependencies), run @rake gems:install@ (use @sudo@ if necessary).
+To install this gem (and all other missing gem dependencies), run @rake gems:install@ (use @sudo@ if necessary). Also, don't forget to restart your webserver after editing environment.rb.
 
 
 h2. Installing the gem manually
@@ -63,6 +63,8 @@ gem 'mislav-will_paginate', '~>2.1' # this will load any 2.x version
 
 # finally, load the library
 require 'will_paginate'</code></pre>
+
+Remember to restart your webserver after editing environment.rb to allow the changes to take effect.
 
 
 h2. Install as plugin using git
