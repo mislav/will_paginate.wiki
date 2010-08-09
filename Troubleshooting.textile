@@ -1,0 +1,50 @@
+This is a FAQ on a number of common pitfalls seen on the "Google group":http://groups.google.com/group/will_paginate.
+
+First make sure that you have the latest release of will_paginate. Each new release fixes a number of outstanding bugs. Check the [[installation]] instructions and see below how to find out which version do you have.
+
+If these tips don't help and you become sure you've found a bug, here is "a list of open will_paginate bugs":http://err.lighthouseapp.com/projects/466-plugins/tickets?q=state%3Aopen+tagged%3Awill_paginate. Check if it's already been reported and create a new ticket if it's not (see [[Report bugs]]).
+
+h2. I'm not sure if I installed will_paginate correctly in my Rails application.
+
+Read the [[installation]] instructions. Your application should either load the gem or have the plugin located in "vendor/plugins/will_paginate/" directory. To see if the library has been loaded, open "script/console" of your app and try the following lines:
+
+<pre><code>>> defined? WillPaginate
+>> [].paginate
+>> ActiveRecord::Base.respond_to? :paginate
+</code></pre>
+
+If any of these lines return @false@ or result in an error, will_paginate is *not* properly loaded in your app.
+
+h2. I don't know which version of will_paginate I have.
+
+It's easy to find out will_paginate version. Open "script/console" of your app and type:
+
+<pre><code>>> require "will_paginate/version"
+>> WillPaginate::VERSION::STRING
+</code></pre>
+
+If "will_paginate/version" doesn't exist, then you have a very old version of will_paginate and you should *upgrade immediately* (see [[Installation]]).
+
+h2. I'm getting _"undefined method `total_pages'"_ error when rendering in the view!
+
+In newer versions, the `page_count' method of WillPaginate::Collection class has been renamed to `total_pages' for consistency. This broke some Sphinx and Ferret plugins for fulltext indexing in Rails because they were emulating WillPaginate::Collection when trying to be "will_paginate compatible".
+
+If you are indeed using 3rd party code like this, please update your Sphinx (or Ferret) plugin to the latest version or ask on their mailing lists about this error. Otherwise feel free to report this on our mailing list (top).
+
+h2. Pagination works fine until I click on page 2 or further and my URL parameters get lost.
+
+See [[Simple search]] for explanation of why this happens.
+
+h2. Pagination seems to return the same result set regardless of page number.
+
+First inspect the URL. Let's say that it looks like this:
+
+<pre><code>http://example.com/posts?page=2
+</code></pre>
+
+You can see that the default name for the page parameter in the URL is, unsurprisingly, "page". You have to make sure that, in your controller, you pass that parameter to the paginating finder:
+
+<pre><code>@posts = Post.paginate :page => params[:page], :order => 'created_at DESC'
+</code></pre>
+
+If a wrong parameter is passed as @:page@ parameter, pagination will forever be "stuck" on page 1.
