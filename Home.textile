@@ -9,5 +9,6 @@ h2. Resources
 
 * [[Installation]] instructions
 * [[Usage examples]]
-* Ryan Bates made an awesome "will_paginate screencast":http://railscasts.com/episodes/51, check it out.
-* Join our "Google group":http://groups.google.com/group/will_paginate
+* [[Report bugs]]
+* Join the "Google group":http://groups.google.com/group/will_paginate
+* Watch the "will_paginate screencast":http://railscasts.com/episodes/51
