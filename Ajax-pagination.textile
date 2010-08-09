@@ -37,7 +37,7 @@ First of all, make sure your controller responds to Ajax requests by updating th
 <pre><code># app/cotrollers/posts_controller.rb
 
 def index
-  @users = User.paginate :page => params[:page]
+  @posts = Post.paginate :page => params[:page]
 
   respond_to do |format|
     format.html
@@ -62,17 +62,15 @@ document.observe("dom:loaded", function() {
   if (container) {
     var img = new Image
     img.src = '/images/spinner.gif'
-    var spinner = null
 
-    function Spinner() {
-      spinner = new Element('img', { src: img.src, 'class': 'spinner' })
-      return spinner
+    function createSpinner() {
+      new Element('img', { src: img.src, 'class': 'spinner' })
     }
 
     container.observe('click', function(e) {
       var el = e.element()
       if (el.match('.pagination a')) {
-        el.up('.pagination').insert(Spinner())
+        el.up('.pagination').insert(createSpinner())
         new Ajax.Request(el.href, { method: 'get' })
         e.stop()
       }
