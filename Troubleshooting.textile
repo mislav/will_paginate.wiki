@@ -31,7 +31,7 @@ In newer versions, the `page_count' method of WillPaginate::Collection class has
 
 If you are indeed using 3rd party code like this, please update your Sphinx (or Ferret) plugin to the latest version or ask on their mailing lists about this error. Otherwise feel free to report this on our mailing list (top).
 
-Not using Sphinx or Ferret but still getting this error? Make sure you action is using #paginate (Post.paginate), and not #find (Post.find) .
+Not using Sphinx or Ferret but still getting this error? Make sure your action is using #paginate (Post.paginate), and not #find (Post.find).
 
 h2. Pagination works fine until I click on page 2 or further and my URL parameters get lost.
 
