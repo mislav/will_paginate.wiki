@@ -24,7 +24,7 @@ h2. Resources
 * [[Simple search]] functionality
 * [[Troubleshooting]] or [[Report bugs]]
 * Join the "Google group":http://groups.google.com/group/will_paginate
-* "API documentation":http://mislav.caboo.se/static/will_paginate/doc/ (generated with RDoc)
+* "API documentation":http://gitrdoc.com/mislav/will_paginate/tree/master/ (generated with RDoc)
 
 Also on GitHub:
 
