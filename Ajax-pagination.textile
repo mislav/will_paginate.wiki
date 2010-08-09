@@ -20,7 +20,7 @@ Let's suppose you have a search box and you want to paginate search results. The
 # the partial that renders those results is named "search_results";
 # the same partial renders all the results wrapped in a DIV with an ID "results";
 # the "results" DIV also contains the pagination links;
-# you have a graphic progress indicator (a "spinner") saved in "images/spinner.gif".
+# you have a "graphic progress indicator":http://ajaxload.info/ (a "spinner") saved in "images/spinner.gif".
 
 <pre><code># app/views/posts/_search_results.html.erb
 
