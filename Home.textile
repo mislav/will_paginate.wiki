@@ -8,5 +8,6 @@ Pagination is just limiting the number of records displayed. Why should you let 
 h2. Resources
 
 * [[Installation]] instructions
+* [[Usage examples]]
 * Ryan Bates made an awesome "will_paginate screencast":http://railscasts.com/episodes/51, check it out.
 * Join our "Google group":http://groups.google.com/group/will_paginate
