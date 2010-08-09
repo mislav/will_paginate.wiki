@@ -8,3 +8,6 @@ In file railtie.rb method
     end
 
 The stuff inside the "if defined?" is never executed. I've the latest Rails 3 from git ("Beta2 ++") and ruby 1.9.2-head. I wondered why I got "paginiate - no such method" and found the reason above.
+
+
+UPDATE: actually, it's not the "if", alread the block for "initializer... do |app|" isn't reached.
