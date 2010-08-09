@@ -22,9 +22,8 @@ Let's suppose you have a search box and you want to paginate search results. The
 # the "results" DIV also contains the pagination links;
 # you have a graphic progress indicator (a "spinner") saved in "images/spinner.gif".
 
-So, its overall structure would be:
+<pre><code># app/views/posts/_search_results.html.erb
 
-<pre><code># the "app/views/posts/_search_results.html.erb" partial
 <div id="results">
   <% for post in @posts %>
     ... render each post ...
@@ -36,6 +35,7 @@ So, its overall structure would be:
 First of all, make sure your controller responds to Ajax requests by updating the "results" DIV:
 
 <pre><code># app/cotrollers/posts_controller.rb
+
 def index
   @users = User.paginate :page => params[:page]
 
@@ -52,7 +52,8 @@ end
 
 Next, the unobtrusive JavaScript code:
 
-<pre><code>// public/javascripts/application.js
+<pre><code># public/javascripts/application.js
+
 document.observe("dom:loaded", function() {
   // the element in which we will observe all clicks and capture
   // ones originating from pagination links
