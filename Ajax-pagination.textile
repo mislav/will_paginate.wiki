@@ -82,20 +82,19 @@ document.observe("dom:loaded", function() {
 </code></pre>
 
 If you want Ajax and non-Ajax pagination the same time you could change the JavaScript code like that:
-<pre>
-<code>
-...
+<pre><code>...
       var el = e.element()
       if (el.match('.pagination.ajax a')) {
         el.up('.pagination').insert(createSpinner())
-...
-</code>
-</pre>
-now you're able to use both types the same time:
-<pre><code>...
-  <!-- non-Ajax type -->
-  <%= will_paginate @posts %>
+...</code></pre>
+now you're able to use both types the same time.
 
-  <!-- Ajax type -->
-  <%= will_paginate @posts, :class => 'pagination ajax' %>
+Non-Ajax version:
+<pre><code>...
+    <%= will_paginate @posts %>
+...</code></pre>
+
+Ajax version:
+<pre><code>...
+    <%= will_paginate @posts, :class => 'pagination ajax' %>
 ...</code></pre>
