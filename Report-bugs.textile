@@ -1,11 +1,11 @@
-Tell me what happened so I can fix it. Issues are filed on "the Lighthouse project":http://sod.lighthouseapp.com/projects/17958-will_paginate/tickets?q=all.
+Tell me what happened so I can fix it. Issues are filed on "here on the GitHub project":http://github.com/mislav/will_paginate/issues.
 
 Don't forget to check out the [[troubleshooting]] section of frequently asked questions.
 
 Steps to make an awesome bug report:
 
-# Run @rake test@ in the will_paginate directory. (You will need SQLite3.) Copy the output if there are failing tests.
-# Register on Lighthouse to create a new ticket.
-# Write a descriptive, short title. Provide as much info as you can in the body and tag it with meaningful tags, if you feel like it.
+# Run @rake test@ in the will_paginate directory. (You will need SQLite3.) Copy the output if there are failing tests;
+# (If you haven't already) Register on GitHub to create a new issue;
+# Write a descriptive, short title. Provide as much info as you can in the body.
 
-Here is an example of a "great bug report and patch":http://sod.lighthouseapp.com/projects/17958-will_paginate/tickets/172-total_entries-ignored-in-paginate_by_sql.
+The "old issue tracker for will_paginate is here":http://sod.lighthouseapp.com/projects/17958-will_paginate/tickets?q=all&filter=all.
