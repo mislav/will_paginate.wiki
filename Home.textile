@@ -13,7 +13,6 @@ _The plugin officially supports Rails versions *1.2.6* and *2.0.2*. Databases su
 h2. Resources
 
 * [[Installation]] instructions
-* [[Usage examples]]
 * [[Simple search]] functionality
 * [[Internals]] - how does Will Paginate hook into Rails
 * [[Report bugs]]
