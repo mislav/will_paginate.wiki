@@ -2,6 +2,8 @@ This is the official home for the will_paginate library. You can find "will_pagi
 
 The name of the will_paginate gem is now *"mislav-will_paginate"* because it's being built by GitHub. If you have a gem named "will_paginate", *it is old* and you are advised to remove it from your system.
 
+*Important:* read about the [[backwards incompatibility]] in the next big, framework-agnostic release of will_paginate library.
+
 Refer to [[installation]] instructions for more info. The gem is preferred method of installation; if you have the plugin in "vendor/plugins/will_paginate/" directory, _it may be best to remove it_ and simply configure your application to load the gem.
 
 h2. Basics
