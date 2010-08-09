@@ -14,8 +14,14 @@ Also:
 * Read about the [[internals]] if you’re interested what happens when the library loads.
 * [[Report bugs]].
 
+h2. Using Rails 3.0
 
-h2. Using Rails gem dependencies (Rails 2.1 or later)
+Add the "will_paginate" prerelease gem to your Gemfile.
+
+<pre><code>gem "will_paginate", "~> 3.0.pre2"
+</code></pre>
+
+h2. Using Rails gem dependencies (Rails 2.1-2.3)
 
 To enable the library your Rails project, use the @gem@ configuration method in "config/environment.rb"
 
