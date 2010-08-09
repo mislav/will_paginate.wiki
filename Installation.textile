@@ -18,7 +18,7 @@ Also:
 
 h2. Using Rails 2.1 gem dependencies
 
-To enable the library your Rails 2.1 (or greater) project, use the @gem@ configuration method in "config/environment.rb":
+To enable the library your Rails 2.1 (or greater) project, use the @gem@ configuration method in "config/environment.rb"
 
 <pre><code>Rails::Initializer.run do |config|
   config.gem 'mislav-will_paginate', :version => '~> 2.3.2', :lib => 'will_paginate', 
@@ -58,8 +58,8 @@ That will always load the latest installed version of the gem. If you want to ha
 <pre><code># choose one of the following constraints:
 gem 'mislav-will_paginate', '2.1.0'
 gem 'mislav-will_paginate', '>=2.1.0'
-gem 'mislav-will_paginate', '~>2.1' # this will load any 2.x version (greater or equal to 2.1),
-                                    # but not 3.x
+gem 'mislav-will_paginate', '~>2.1' # this will load any 2.x version
+                                    # (greater or equal to 2.1), but not 3.x
 
 # finally, load the library
 require 'will_paginate'</code></pre>
@@ -82,7 +82,7 @@ git merge braid/track
 
 # now you should have the library in vendor/plugins/will_paginate</code></pre>
 
-*Alternative to Braid:* if you’re using Rails *2.1*, you can simply use "script/plugin". It will export all the code from GitHub into "vendor/plugins":
+*Alternative to Braid:* if you’re using Rails *2.1*, you can simply use "script/plugin". It will export all the code from GitHub into "vendor/plugins"
 
 <pre><code>script/plugin install git://github.com/mislav/will_paginate.git</code></pre>
 
