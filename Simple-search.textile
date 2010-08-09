@@ -7,7 +7,7 @@ def self.search(search, page)
 end
 </code></pre>
 
-The plugin changed since this screencast was recorded. When you create a search form, make sure its method is @GET@:
+But, the plugin changed since this screencast was recorded. When you create a search form, *make sure* its method is @GET@:
 
 <pre><code><% form_tag request.path, :method => 'get' do %>
   <% content_tag :label do %>
@@ -17,4 +17,6 @@ The plugin changed since this screencast was recorded. When you create a search 
 <% end %>
 </code></pre>
 
-If your form's action is @POST@, then the search term won't be applied to subsequent page links.
+If your form's action is @POST@ (or any other HTTP method) then the search term won't be applied to subsequent page links. In other words, when you click the "Next page" or any other page link, the search parameter(s) would be lost.
+
+Search forms that post with @GET@ are better practice, anyway. One of immediate benefits is that users are able to bookmark search results. Other benefits are caching: browsers (and proxies, backends, etc.) are happy to cache content that was a result of a @GET@ request.
