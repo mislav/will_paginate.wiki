@@ -33,6 +33,14 @@ If you are indeed using 3rd party code like this, please update your Sphinx (or 
 
 Not using Sphinx or Ferret but still getting this error? Make sure your action is using #paginate (Post.paginate), and not #find (Post.find).
 
+If you are using RSpec you will get this error if you stub out an array of models in a paginated view. You can instead try something such as:
+<pre><code>
+    @widgets_collection = [widget_98, widget_99]
+    @widgets_collection.stub!(:total_pages).and_return(1)
+    @widgets_collection.stub!(:paginate   ).and_return(@widgets_collection)
+    assigns[:widgets] = @widgets_collection
+</code></pre>
+
 h2. Pagination works fine until I click on page 2 or further and my URL parameters get lost.
 
 See [[Simple search]] for explanation of why this happens.
