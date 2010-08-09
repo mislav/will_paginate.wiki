@@ -33,6 +33,7 @@ h2. Resources
 * "API documentation":http://gitrdoc.com/mislav/will_paginate/tree/master/ (generated with RDoc)
 * "How to use will_paginate with non-ActiveRecord collection or array":http://www.pathf.com/blogs/2008/06/how-to-use-will_paginate-with-non-activerecord-collectionarray/
 * "Paginating documents with couchrest and will_paginate":http://opensourcery.co.za/2010/02/08/paginating-documents-with-couchrest-and-will_paginate/
+* "Roll your own pagination links with will_paginate":http://thewebfellas.com/blog/2008/8/3/roll-your-own-pagination-links-with-will_paginate
 
 Also on GitHub:
 
