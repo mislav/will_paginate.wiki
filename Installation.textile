@@ -24,7 +24,7 @@ To enable the library your Rails project, use the @gem@ configuration method in 
 end
 </code></pre>
 
-To install this gem (and all other missing gem dependencies), run @rake gems:install@ (use @sudo@ if necessary). Also, don't forget to restart your webserver after editing environment.rb.
+To install this gem (and all other missing gem dependencies), run @rake gems:install@ (use @sudo@ if necessary). Also, because you edited the environment file, don't forget to restart your web server for the changes to take effect.
 
 
 h2. Installing the gem manually
@@ -38,7 +38,7 @@ The will_paginate gem is hosted on Gemcutter. Check if it's already present in y
 
 If not, follow the instructions on the "Gemcutter website":http://gemcutter.org/ to add it to your sources. Once you're done, continue installing the gem:
 
-<pre><code>$ gem install will_paginate</code></pre>
+<pre><code>$ [sudo] gem install will_paginate</code></pre>
 
 To enable the library your Rails 2.0.x or 1.2.x project, require it in "config/environment.rb"
 
