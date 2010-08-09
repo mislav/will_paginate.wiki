@@ -28,9 +28,9 @@ h2. Resources
 
 Also on GitHub:
 
-* "Browse the source code":/mislav/will_paginate/tree/master
-* "See recent commits":/mislav/will_paginate/commits/master
-* Read "the CHANGELOG":/mislav/will_paginate/tree/master/CHANGELOG
+* "Browse the source code":http://github.com/mislav/will_paginate/tree/master
+* "See recent commits":http://github.com/mislav/will_paginate/commits/master
+* Read "the CHANGELOG":http://github.com/mislav/will_paginate/tree/master/CHANGELOG
 * [[Internals]] on how will_paginate hooks into Rails
 
 _The plugin officially supports Rails versions *1.2.6* up to *2.3.2*. Databases supported should be all which have ActiveRecord adapters; the test suite covers MySQL, PostgreSQL and SQLite3._
