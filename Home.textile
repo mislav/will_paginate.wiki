@@ -25,6 +25,7 @@ h2. Resources
 * [[Troubleshooting]] or [[Report bugs]]
 * Join the "Google group":http://groups.google.com/group/will_paginate
 * "API documentation":http://gitrdoc.com/mislav/will_paginate/tree/master/ (generated with RDoc)
+* "How to use will_paginate with non-ActiveRecord collection or array":http://www.pathf.com/blogs/2008/06/how-to-use-will_paginate-with-non-activerecord-collectionarray/
 
 Also on GitHub:
 
