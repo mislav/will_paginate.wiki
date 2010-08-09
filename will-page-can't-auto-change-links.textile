@@ -13,3 +13,5 @@ but the link alway ?page=2
 how do i fiex this..
 
 think you
+
+This is not the place to ask this kind of questions. Open an issue on the Issue tracker instead.
