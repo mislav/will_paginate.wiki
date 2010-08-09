@@ -107,6 +107,9 @@ sake will_paginate:install</code></pre>
 
 To update the plugin (and you should do that regularly!), just repeat the above command (without mkdir). That will extract new files over the old ones. Or, you could use the above Sake task. It will not remove files that are no longer used, however. You can always make a clean install: remove "vendor/plugins/will_paginate" and start over from the top.
 
+You can build a gem when you unzipped the tarball:
+
+<pre><code> gem build will_paginate.gemspec</pre></code>
 
 h2. Using SVN
 
