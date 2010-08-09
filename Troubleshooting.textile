@@ -13,7 +13,7 @@ Read the [[installation]] instructions. Your application should either load the 
 >> ActiveRecord::Base.respond_to? :paginate
 </code></pre>
 
-If any of these lines return @false@ or result in an error, will_paginate is *not* properly loaded in your app.
+If any of these lines return @nil@ or result in an error, will_paginate is *not* properly loaded in your app.
 
 h2. I don't know which version of will_paginate I have.
 
