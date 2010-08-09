@@ -9,26 +9,4 @@ Ryan Bates made an awesome "will_paginate screencast":http://railscasts.com/epis
 
 Your mind reels with questions? Join our "Google group":http://groups.google.com/group/will_paginate.
 
-h2. Install the plugin
-
-Simply do:
-
-<pre><code>script/plugin install svn://errtheblog.com/svn/plugins/will_paginate
-</code></pre>
-
-Alternatively, you can add the whole Err repository to plugin sources:
-
-<pre><code>script/plugin source svn://errtheblog.com/svn/plugins
-</code></pre>
-
-You only have to do this once, then you can install will_paginate to each of your applications simply like this:
-
-<pre><code>script/plugin install will_paginate
-</code></pre>
-
-To see what other plugins are now available to you, list the newly added plugin source:
-
-<pre><code>script/plugin list --source=svn://errtheblog.com/svn/plugins
-</code></pre>
-
-The plugin officially supports Rails versions 1.2.6 and 2.0.2. You can browse its source code on "Warehouse":http://plugins.require.errtheblog.com/browser/will_paginate.
+[[Installation]] instructions
