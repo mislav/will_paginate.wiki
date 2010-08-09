@@ -5,8 +5,8 @@ Pagination is just limiting the number of records displayed. Why should you let 
 
 … and then render the page links with a single view helper? Well, now you can.
 
-Ryan Bates made an awesome "will_paginate screencast":http://railscasts.com/episodes/51, check it out.
+h2. Resources
 
-Your mind reels with questions? Join our "Google group":http://groups.google.com/group/will_paginate.
-
-[[Installation]] instructions
+* [[Installation]] instructions
+* Ryan Bates made an awesome "will_paginate screencast":http://railscasts.com/episodes/51, check it out.
+* Join our "Google group":http://groups.google.com/group/will_paginate
