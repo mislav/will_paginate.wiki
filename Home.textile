@@ -26,7 +26,7 @@ h2. Resources
 * Join the "Google group":http://groups.google.com/group/will_paginate
 * "API documentation":http://gitrdoc.com/mislav/will_paginate/tree/master/ (generated with RDoc)
 * "How to use will_paginate with non-ActiveRecord collection or array":http://www.pathf.com/blogs/2008/06/how-to-use-will_paginate-with-non-activerecord-collectionarray/
-* "Paginating documents with couchrest and will_paginate":opensourcery.co.za/2010/02/08/paginating-documents-with-couchrest-and-will_paginate/
+* "Paginating documents with couchrest and will_paginate":http://opensourcery.co.za/2010/02/08/paginating-documents-with-couchrest-and-will_paginate/
 
 Also on GitHub:
 
