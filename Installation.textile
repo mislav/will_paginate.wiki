@@ -95,6 +95,11 @@ Here is the download link for the "latest state of the will_paginate master bran
 wget -nv http://github.com/mislav/will_paginate/tarball/master -O- | \
   tar xzv -C vendor/plugins/will_paginate --strip 1</code></pre>
 
+on windows
+<pre><code>
+wget http://github.com/mislav/will_paginate/tarball/master
+then untar/zip it, drop it in vendor/plugins/will_paginate
+</code></pre>
 This process is "available as a Sake task":http://pastie.org/pastes/161203.
 
 <pre><code>sake -i http://pastie.org/161203.txt
