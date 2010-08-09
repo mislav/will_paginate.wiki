@@ -15,9 +15,9 @@ Also:
 * [[Report bugs]].
 
 
-h2. Using Rails 2.1 (or later) gem dependencies
+h2. Using Rails gem dependencies (Rails 2.1 or later)
 
-To enable the library your Rails 2.1 (or later) project, use the @gem@ configuration method in "config/environment.rb"
+To enable the library your Rails project, use the @gem@ configuration method in "config/environment.rb"
 
 <pre><code>Rails::Initializer.run do |config|
   config.gem 'will_paginate', :version => '~> 2.3.11', :source => 'http://gemcutter.org'
@@ -31,16 +31,16 @@ h2. Installing the gem manually
 
 First, ensure that you’re running *at least* "RubyGems 1.3.2":http://rubyforge.org/frs/?group_id=126&release_id=37073 (check @gem -v@ if you’re not sure).
 
-The will_paginate gem is hosted on Gemcutter. Add it to your gem sources (once per machine):
+The will_paginate gem is hosted on Gemcutter. Check if it's already present in your sources list:
 
-<pre><code>gem sources -a http://gemcutter.org
+<pre><code>$ gem sources
 </code></pre>
 
-Install the library:
+If not, follow the instructions on the "Gemcutter website":http://gemcutter.org/ to add it to your sources. Once you're done, continue installing the gem:
 
-<pre><code>gem install will_paginate</code></pre>
+<pre><code>$ gem install will_paginate</code></pre>
 
-To enable the library your Rails 2.0.x (or even 1.2.x) project, load it in "config/environment.rb"
+To enable the library your Rails 2.0.x or 1.2.x project, require it in "config/environment.rb"
 
 <pre><code>Rails::Initializer.run do |config|
   ...
@@ -54,10 +54,10 @@ require "will_paginate"
 That will always load the latest installed version of the gem. If you want to have control of the version loaded, you can use version constraints with the gem method:
 
 <pre><code># choose one of the following constraints:
-gem 'mislav-will_paginate', '2.3.11'
-gem 'mislav-will_paginate', '>= 2.3.11'
-gem 'mislav-will_paginate', '~> 2.3.11' # this will load any 2.3.x version
-                                    # (greater or equal to 2.3.11), but not 2.4 or 3.x
+gem 'will_paginate', '2.3.11'
+gem 'will_paginate', '>= 2.3.11'
+gem 'will_paginate', '~> 2.3.11' # this will load any 2.3.x version
+                             # (greater or equal to 2.3.11), but not 2.4 or 3.x
 
 # finally, load the library
 require 'will_paginate'</code></pre>
