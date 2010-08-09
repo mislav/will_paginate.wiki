@@ -1,8 +1,8 @@
 This is the official home for the will_paginate library. You can find "will_paginate API documentation here":http://gitrdoc.com/mislav/will_paginate/tree/master/.
 
-The name of the will_paginate gem is now *"mislav-will_paginate"* because it's being built by GitHub. If you have a gem named "will_paginate", *it is old* and you are advised to remove it from your system.
+The name of the will_paginate gem is now *"will_paginate"* and hosted on "Gemcutter":http://gemcutter.org/. If you have a gem named "mislav-will_paginate", it is stable but will never receive updates, since GitHub is no longer building new gems. You are strongly advised to switch your apps over to use the "will_paginate" gem since it will receive updates.
 
-*Important:* read about the [[backwards incompatibility]] in the next big, framework-agnostic release of will_paginate library.
+*Important:* read about the [[backwards incompatibility]] in the next big, framework-agnostic release of will_paginate library (v3.0).
 
 Refer to [[installation]] instructions for more info. The gem is preferred method of installation; if you have the plugin in "vendor/plugins/will_paginate/" directory, _it may be best to remove it_ and simply configure your application to load the gem.
 
