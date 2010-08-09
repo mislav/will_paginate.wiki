@@ -1,0 +1,10 @@
+Tell us what happened so we can fix it, quick! Issues are filed on "the Lighthouse project":http://err.lighthouseapp.com/projects/466-plugins/tickets?q=tagged:will_paginate.
+
+Steps to make an awesome bug report:
+
+# Run rake test in the will_paginate directory. (You will need SQLite3.) Copy the output if there are failing tests.
+# Register on Lighthouse to create a new ticket.
+# Write a descriptive, short title. Provide as much info as you can in the body. Assign the ticket to Mislav and tag it with meaningful tags, @will_paginate@ being among them.
+# Yay! You will be notified on updates automatically.
+
+Here is an example of a "great bug report and patch":http://err.lighthouseapp.com/projects/466/tickets/172-total_entries-ignored-in-paginate_by_sql.
