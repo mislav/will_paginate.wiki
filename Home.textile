@@ -33,4 +33,4 @@ Also on GitHub:
 * Read "the CHANGELOG":/mislav/will_paginate/tree/master/CHANGELOG
 * [[Internals]] on how will_paginate hooks into Rails
 
-_The plugin officially supports Rails versions *1.2.6* up to *2.1.0*. Databases supported should be all which have ActiveRecord adapers; the test suite covers MySQL, PostgreSQL and SQLite3._
+_The plugin officially supports Rails versions *1.2.6* up to *2.3.2*. Databases supported should be all which have ActiveRecord adapers; the test suite covers MySQL, PostgreSQL and SQLite3._
