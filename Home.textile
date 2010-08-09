@@ -1,4 +1,4 @@
-This is the official home for the will_paginate library.
+This is the official home for the will_paginate library. You can find "will_paginate API documentation here":http://mislav.caboo.se/static/will_paginate/doc/.
 
 The name of the will_paginate gem is now *"mislav-will_paginate"* because it's being built by GitHub. If you have a gem named "will_paginate", *it is old* and you are advised to remove it from your system.
 
@@ -22,6 +22,7 @@ h2. Resources
 * [[Simple search]] functionality
 * [[Troubleshooting]] or [[Report bugs]]
 * Join the "Google group":http://groups.google.com/group/will_paginate
+* "API documentation":http://mislav.caboo.se/static/will_paginate/doc/ (generated with RDoc)
 
 Also on GitHub:
 
