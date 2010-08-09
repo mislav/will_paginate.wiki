@@ -2,11 +2,11 @@ This is the official home for the will_paginate library.
 
 The name of the will_paginate gem is now *"mislav-will_paginate"* because it's being built by GitHub. If you have a gem named "will_paginate", *it is old* and you are advised to remove it from your system.
 
-Refer to [[installation]] instructions for more info. The gem is preferred method of installation; if you have the plugin in "vendor/plugins/will_paginate/" it may be best to remove it and simply configure your application to load the gem.
+Refer to [[installation]] instructions for more info. The gem is preferred method of installation; if you have the plugin in "vendor/plugins/will_paginate/" directory, _it may be best to remove it_ and simply configure your application to load the gem.
 
 h2. Basics
 
-It's very easy to do pagination on an ActiveRecord model:
+It's very easy to do pagination on ActiveRecord models:
 
 <pre><code>@posts = Post.paginate :page => params[:page], :order => 'created_at DESC'
 </code></pre>
@@ -24,4 +24,4 @@ h2. Resources
 * [[Troubleshooting]] or [[Report bugs]]
 * Join the "Google group":http://groups.google.com/group/will_paginate
 
-_The plugin officially supports Rails versions *1.2.6* and *2.0.2*. Databases supported should be all which have ActiveRecord adapers; the test suite covers MySQL, PostgreSQL and SQLite3._
+_The plugin officially supports Rails versions *1.2.6* up to *2.1.0*. Databases supported should be all which have ActiveRecord adapers; the test suite covers MySQL, PostgreSQL and SQLite3._
