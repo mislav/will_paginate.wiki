@@ -9,6 +9,6 @@ h2. Resources
 
 * [[Installation]] instructions
 * [[Usage examples]]
+* [[Simple search]] functionality
 * [[Report bugs]]
 * Join the "Google group":http://groups.google.com/group/will_paginate
-* Watch the "will_paginate screencast":http://railscasts.com/episodes/51
