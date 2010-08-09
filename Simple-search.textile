@@ -1,0 +1,10 @@
+Ryan Bates of [railscasts.com](http://railscasts.com/) recorded the "will_paginate screencast":http://railscasts.com/episodes/51. In it, he creates a simple search form that displays paginated results.
+
+<pre><code>
+<% form_tag '.', :method => 'get' do %>
+  <% content_tag :label do %>
+    US state:
+    <%= text_field_tag :usstate, params[:usstate] %>
+  <% end %>
+<% end %>
+</code></pre>
