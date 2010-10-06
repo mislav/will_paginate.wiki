@@ -9,20 +9,24 @@ Refer to [[installation]] instructions for more info. The gem is preferred metho
 h2. Basics
 
 In Model, include following,
-<pre><code>class Post < ActiveRecord::Base
+```ruby
+class Post < ActiveRecord::Base
   cattr_reader :per_page
   @@per_page = 10
-end</code></pre>
+end
+```
 
 It's very easy to do pagination on ActiveRecord models:
 
-<pre><code>@posts = Post.paginate :page => params[:page], :order => 'created_at DESC'
-</code></pre>
+```ruby
+@posts = Post.paginate :page => params[:page], :order => 'created_at DESC'
+```
 
 In the view, page links can be rendered with a single view helper:
 
-<pre><code><%= will_paginate @posts %>
-</code></pre>
+```ruby
+<%= will_paginate @posts %>
+```
 
 h2. Resources
 
