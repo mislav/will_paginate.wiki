@@ -1,4 +1,4 @@
-This is the official home for the will_paginate library. You can find "will_paginate API documentation here":http://gitrdoc.com/mislav/will_paginate/tree/master/.
+This is the official home for the will_paginate library. You can find "will_paginate API documentation here":http://rubydoc.info/gems/will_paginate/.
 
 The name of the will_paginate gem is now *"will_paginate"* and hosted on "RubyGems":http://rubygems.org/. If you have a gem named "mislav-will_paginate", it is stable but will never receive updates, since GitHub is no longer building new gems. You are strongly advised to switch your apps over to use the "will_paginate" gem since it will receive updates.
 
