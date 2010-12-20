@@ -28,6 +28,12 @@ In the view, page links can be rendered with a single view helper:
 <%= will_paginate @posts %>
 ```
 
+and you can also render information about the collection
+
+```ruby
+<%= page_entries_info @posts %>  #-> Displaying posts 6 - 10 of 26 in total
+```
+
 h2. Resources
 
 * [[Installation]] instructions
