@@ -98,3 +98,16 @@ Ajax version:
 <pre><code>...
     <%= will_paginate @posts, :class => 'pagination ajax' %>
 ...</code></pre>
+
+h2. Ajax pagination easier with jQuery
+
+You only need to add one more script on your search page where embedded the search result (according to sample above).
+<pre><code>
+	<script type="text/javascript">
+		//ajax search
+		$('.pagination a').live('click',function (){  
+	            $.getScript(this.href);  
+	            return false;  
+	    });
+	</script>
+</code></pre>
