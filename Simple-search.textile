@@ -1,4 +1,4 @@
-Ryan Bates of [railscasts.com](http://railscasts.com/) recorded the "will_paginate screencast":http://railscasts.com/episodes/51. In it, he creates a simple search form that displays paginated results. Here is what Ryan wrote in the model, for example:
+Ryan Bates of "railscasts.com":http://railscasts.com/ recorded the "will_paginate screencast":http://railscasts.com/episodes/51. In it, he creates a simple search form that displays paginated results. Here is what Ryan wrote in the model, for example:
 
 <pre><code># models/product.rb
 def self.search(search, page)
