@@ -8,6 +8,11 @@ Refer to [[installation]] instructions for more info. The gem is preferred metho
 
 h2. Basics
 
+Add this to config/environment.rb :
+```ruby
+require 'will_paginate'
+```
+
 In Model, include following,
 ```ruby
 class Post < ActiveRecord::Base
