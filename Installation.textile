@@ -1,7 +1,6 @@
 If you're experiencing issues installing:
 
 * See the [[troubleshooting]] section.
-* Read about the [[internals]] if you’re interested what happens when the library loads.
 * [[Report bugs]].
 
 h2. Using Rails 3.0 and above
