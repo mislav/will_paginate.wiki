@@ -16,9 +16,9 @@ You can still customize global view options like this:
 WillPaginate::ViewHelpers.pagination_options[:next_label] = "Load more"
 ~~~
 
-However, will_paginate supports i18n now so it's best to translate labels and other output through translations in your locale files. This way you support more than one language in your app.
+However, **will_paginate now supports i18n** so it's best to translate labels and other output through translations in your locale files. This way you support more than one language in your app.
 
-The HTML output of `will_paginate` has changed slightly:
+**The HTML output** of `will_paginate` has changed slightly:
 
 * the current page markup `<span class="current">1</span>` is now a more semantic `<em class="current">1</em>`
 * the "prev_page" classname for previous page link is now "previous_page" for consistency
@@ -29,7 +29,7 @@ You can still create your own link renderers: for instance, in Rails just subcla
 
 ## Active Record
 
-The `paginated_each` method is gone. The [built-in `find_each` is better][batches] for iterating through all records in the database:
+**The `paginated_each` method is gone**. The [built-in `find_each` is better][batches] for iterating through all records in the database:
 
 ~~~ ruby
 User.find_each do |user|
@@ -37,7 +37,7 @@ User.find_each do |user|
 end
 ~~~
 
-Paginating by IDs with the `paginate` method is not supported anymore:
+**Paginating by IDs** with the `paginate` method is not supported anymore:
 
 ~~~ ruby
 # not supported anymore
@@ -57,14 +57,14 @@ end
 User.by_ids(user_ids).page(1)
 ~~~
 
-The `:finder` parameter for the `paginate` method is not supported anymore.
+**The `:finder` parameter** for the `paginate` method is not supported anymore.
 
 ~~~ ruby
 # not supported anymore
 User.paginate(:page => 1, :finder => 'find_custom')
 ~~~
 
-Also, Active Record dynamic paginating finders such as `paginate_by_name` are not supported anymore. Instead, use the new scope features:
+Also, Active Record **dynamic paginating finders** such as `paginate_by_name` are not supported anymore. Instead, use the new scope features:
 
 ~~~ ruby
 User.scoped_by_name('mislav').page(1)
@@ -72,7 +72,7 @@ User.scoped_by_name('mislav').page(1)
 
 ## WillPaginate::Collection
 
-Previously, all objects returned from `paginate` methods were of WillPaginate::Collection type. This is no longer true; in Active Record 3, the `paginate` and `page` methods return a Relation that is extended too *look like* a WillPaginate::Collection. Similarly, DataMapper returns a regular DataMapper::Collection that is also extended.
+Previously, all objects returned from `paginate` methods were of WillPaginate::Collection type. **This is no longer true**; in Active Record 3, the `paginate` and `page` methods return a Relation that is extended too *look like* a WillPaginate::Collection. Similarly, DataMapper returns a regular DataMapper::Collection that is also extended.
 
 Both ActiveRecord::Relation and DataMapper::Collection are *lazy arrays* in the way that they don't execute any SQL queries until the point when data is needed. This makes them better than ordinary arrays.
 

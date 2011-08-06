@@ -1,7 +1,7 @@
 ## Documentation
 
 * [[Installation instructions|installation]]
-* [[Differences between versions 2.3 & 3.0|backwards incompatibility]]
+* [[Differences between v2.3 - v3.0|backwards incompatibility]]
 * [[Troubleshooting]] or [[Report bugs]]
 * [[Simple search]] functionality
 * Join the [Google group][group]
