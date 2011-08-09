@@ -88,7 +88,7 @@ User.scoped_by_name('mislav').page(1)
 
 ## WillPaginate::Collection
 
-Previously, all objects returned from `paginate` methods were of WillPaginate::Collection type. **This is no longer true**; in Active Record 3, the `paginate` and `page` methods return a Relation that is extended too *look like* a WillPaginate::Collection. Similarly, DataMapper returns a regular DataMapper::Collection that is also extended.
+Previously, all objects returned from `paginate` methods were of WillPaginate::Collection type. **This is no longer true**; in Active Record 3, the `paginate` and `page` methods return a Relation that is extended to *look like* a WillPaginate::Collection. Similarly, DataMapper returns a regular DataMapper::Collection that is also extended.
 
 Both ActiveRecord::Relation and DataMapper::Collection are *lazy arrays* in the way that they don't execute any SQL queries until the point when data is needed. This makes them better than ordinary arrays.
 
