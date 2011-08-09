@@ -22,7 +22,7 @@ will_paginate 3.0 and newer doesn't support Rails older than 3.0. If you run an 
 ``` ruby
 ## Rails 2.1 - 2.3: environment.rb
 Rails::Initializer.run do |config|
-  config.gem 'will_paginate', :version => '~> 2.3.15'
+  config.gem 'will_paginate', :version => '~> 2.3.16'
 end
 ```
 

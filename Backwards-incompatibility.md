@@ -16,16 +16,32 @@ You can still customize global view options like this:
 WillPaginate::ViewHelpers.pagination_options[:next_label] = "Load more"
 ~~~
 
-However, **will_paginate now supports i18n** so it's best to translate labels and other output through translations in your locale files. This way you support more than one language in your app.
+However, **will_paginate now supports i18n** so it's best to customize labels and other output [[via translations|i18n]] in your locale files. This way you support more than one language in your app.
 
 **The HTML output** of `will_paginate` has changed slightly:
 
 * the current page markup `<span class="current">1</span>` is now a more semantic `<em class="current">1</em>`
 * the "prev_page" classname for previous page link is now "previous_page" for consistency
 
+<pre class="html"><code>## will_paginate v2.3
+&lt;div class=&quot;pagination&quot;&gt;
+  &lt;span class=&quot;disabled <b>prev_page</b>&quot;&gt;« Previous&lt;/span&gt;
+  &lt;<b>span</b> class=&quot;current&quot;&gt;1&lt;/span&gt;
+  &lt;a href=&quot;./?page=2&quot; rel=&quot;next&quot;&gt;2&lt;/a&gt;
+  ...
+
+## will_paginate v3.0
+&lt;div class=&quot;pagination&quot;&gt;
+  &lt;span class=&quot;disabled <b>previous_page</b>&quot;&gt;← Previous&lt;/span&gt;
+  &lt;<b>em</b> class=&quot;current&quot;&gt;1&lt;/em&gt;
+  ...
+</code></pre>
+
 If you use custom link renderer classes in old will_paginate, you'll probably find that they're broken in the new version since LinkRenderer has mostly been rewritten.
 
 You can still create your own link renderers: for instance, in Rails just subclass the WillPaginate::ActionView::LinkRenderer class.
+
+The `page_entries_info` helper `:entry_name` parameter has been renamed to `:model`.
 
 ## Active Record
 
