@@ -4,27 +4,42 @@ First make sure that you have the latest release of will_paginate compatible wit
 
 If these tips don't help and you become sure you've found a bug, see [[Report bugs]].
 
-h2. I'm not sure if I installed will_paginate correctly in my Rails application.
+h3. I'm not sure if I installed will_paginate correctly in my Rails application.
 
 Your application should either load the will_paginate gem or have the plugin located in "vendor/plugins/will_paginate/" directory. To see if the library has been loaded, open the console for your app and try the following lines:
 
-<pre><code>>> defined? WillPaginate
+<pre class="ruby"><code>>> defined? WillPaginate
 >> ActiveRecord::Base.respond_to? :paginate
 </code></pre>
 
 If any of these lines return @nil/false@, will_paginate has *not* properly loaded in your app.
 
-h2. I don't know which version of will_paginate I have.
+h3. I get "undefined method `paginate'" after upgrading to will_paginate v3.0
 
-It's easy to find out will_paginate version. Open the console for your app and type:
+It's possible that you are trying to paginate a static Array instead of performing a paginated query in the database. For instance, chaining a @paginate@ call after an Active Record @find@ or @all@ methods is wrong:
 
-<pre><code>>> require "will_paginate/version"
+<pre class="ruby"><code># this is wrong:
+Post.find(:conditions => '...').paginate(:page => 1)
+</code></pre>
+
+The above line will return the desired result but defeats the purpose of pagination. Here, the @find@ query will first load _all the records_ from the database, which is dangerous and should be avoided.
+
+If you know what you're doing and really _need to_ paginate Arrays, require this feature explicitly:
+
+<pre class="ruby"><code>require 'will_paginate/array'
+</code></pre>
+
+h3. I don't know which version of will_paginate I have.
+
+It's easy to find out the current version. Open the console for your app and type:
+
+<pre class="ruby"><code>>> require "will_paginate/version"
 >> WillPaginate::VERSION::STRING
 </code></pre>
 
 If "will_paginate/version" doesn't exist, then you have a _very old_ version of will_paginate and you should upgrade.
 
-h2. I'm getting _"undefined method `total_pages'"_ error when rendering in the view!
+h3. I'm getting _"undefined method `total_pages'"_ error when rendering in the view!
 
 In newer versions, the `page_count' method of WillPaginate::Collection class has been renamed to `total_pages' for consistency. This broke some Sphinx and Ferret plugins for fulltext indexing in Rails because they were emulating WillPaginate::Collection when trying to be compatible.
 
@@ -32,11 +47,11 @@ If you are indeed using 3rd party code like this, please update your Sphinx (or 
 
 Not using Sphinx or Ferret but still getting this error? Make sure you're passing a _paginated_ collection to the will_paginate helper, not an ordinary array.
 
-h2. Pagination works fine until I click on page 2 or further and my URL parameters get lost.
+h3. Pagination works fine until I click on page 2 or further and my URL parameters get lost.
 
 See [[Simple search]] for explanation of how this might happen.
 
-h2. Pagination seems to return the same result set regardless of page number.
+h3. Pagination seems to return the same result set regardless of page number.
 
 First inspect the URL. Let's say that it looks like this:
 
