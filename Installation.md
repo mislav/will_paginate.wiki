@@ -1,19 +1,32 @@
-To install will_paginate in Rails 3 or other frameworks:
+To install will_paginate in **Rails 3** or other frameworks:
 
 ``` ruby
 ## Gemfile for Rails 3, Sinatra, or Merb
-gem 'will_paginate', '~> 3.0.pre4'
+gem 'will_paginate', '~> 3.0.0'
 ```
 
 Then run `bundle install`. It will automatically hook into Rails or Merb on application boot.
 
-A Sinatra app needs a couple of extra requires:
+A **Sinatra app** needs a couple of extra requires:
 
 ``` ruby
-## Sinatra
+## Sinatra app:
 require 'will_paginate'
 require 'will_paginate/active_record'  # or data_mapper/sequel
 ```
+
+For **Padrino apps** you need to manually register the Sinatra extension:
+
+~~~ ruby
+## app.rb
+register WillPaginate::Sinatra
+
+## boot.rb
+Padrino.after_load do
+  require 'will_paginate/data_mapper'
+  DataMapper.finalize
+end
+~~~
 
 ## Rails 2.3.x or older
 
