@@ -1,7 +1,7 @@
-To install will_paginate in **Rails 3** or other frameworks:
+To install will_paginate in **Rails >= 3** or other frameworks:
 
 ``` ruby
-## Gemfile for Rails 3, Sinatra, or Merb
+## Gemfile for Rails >= 3, Sinatra, or Merb
 gem 'will_paginate', '~> 3.0.0'
 ```
 
