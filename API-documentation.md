@@ -43,7 +43,8 @@ Returns HTML representing page links for a WillPaginate::Collection-like object.
 In case there is no more than one page in total, nil is returned.
 
 You should customize the text in the output using [[I18n]] instead of using
-options, if possible.
+options, if possible. If you need to customize HTML output, you should create
+your own [[link renderer]].
 
 * `:class` - CSS class name for the generated DIV (default: "pagination")
 * `:previous_label` - default: "« Previous"
@@ -55,8 +56,8 @@ options, if possible.
 * `:param_name` - parameter name for page number in URLs (default: `:page`)
 * `:params` - additional parameters when generating pagination links
   (eg. `:controller => "foo", :action => nil`)
-* `:renderer` - class name, class or instance of a link renderer (default in Rails:
-  WillPaginate::ActionView::LinkRenderer)
+* `:renderer` - class name, class or instance of a [[link renderer]] (default in
+  Rails: WillPaginate::ActionView::LinkRenderer)
 * `:container` - toggles rendering of the DIV container for pagination links, set to
   false only when you are rendering your own pagination markup (default: true)
 
