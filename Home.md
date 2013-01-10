@@ -41,7 +41,7 @@ WillPaginate.per_page = 10
 Post.where(:published => true).paginate(:page => params[:page]).order('id DESC')
 
 # the new, shorter page() method
-Post.page(params[:page]).order('created_at DESC')
+Post.order('created_at DESC').page(params[:page])
 ```
 
 [sample]: http://mislav.uniqpath.com/will_paginate/
