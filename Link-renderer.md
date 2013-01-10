@@ -1,5 +1,5 @@
 If you need to customize HTML output of `will_paginate`, you'll need to subclass
-[WillPaginate::ViewHelpers::LinkRenderer][code], and pass that object with the
+[WillPaginate::ActionView::LinkRenderer][code], and pass that object with the
 `:renderer` option.
 
 There is no documentation how to write your own link renderer, but the source
