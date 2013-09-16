@@ -17,16 +17,26 @@ require 'will_paginate/active_record'  # or data_mapper/sequel
 
 For **Padrino apps** you need to manually register the Sinatra extension:
 
-~~~ ruby
-## app.rb
+``` ruby
+## app/app.rb
 register WillPaginate::Sinatra
 
-## boot.rb
-Padrino.after_load do
+## config/boot.rb
+Padrino.before_load do
+  require 'will_paginate/view_helpers/sinatra'
   require 'will_paginate/data_mapper'
+end
+
+Padrino.after_load do
   DataMapper.finalize
 end
-~~~
+```
+
+Alternatively, you can avoid manual will_paginate install by using Padrino recipes:
+
+```
+padrino g plugin will_paginate
+```
 
 ## Rails 2.3.x or older
 
