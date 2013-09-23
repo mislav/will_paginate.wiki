@@ -1,8 +1,8 @@
-To install will_paginate in **Rails >= 3** or other frameworks:
+To install will_paginate in Rails 3+ or other frameworks:
 
 ``` ruby
-## Gemfile for Rails >= 3, Sinatra, or Merb
-gem 'will_paginate', '~> 3.0.0'
+## Gemfile for Rails 3+, Sinatra, or Merb
+gem 'will_paginate', '~> 3.0.5'
 ```
 
 Then run `bundle install`. It will automatically hook into Rails or Merb on application boot.
@@ -35,12 +35,12 @@ end
 Alternatively, you can avoid manual will_paginate install by using Padrino recipes:
 
 ```
-padrino g plugin will_paginate
+$ padrino g plugin will_paginate
 ```
 
 ## Rails 2.3.x or older
 
-will_paginate 3.0 and newer doesn't support Rails older than 3.0. If you run an older version of Rails, you have to use the 2.3.x version of will_paginate:
+will_paginate 3.0+ will not work on Rails 2. In an older version of Rails, you'll have to use will_paginate 2.3:
 
 ``` ruby
 ## Rails 2.1 - 2.3: environment.rb
@@ -49,7 +49,7 @@ Rails::Initializer.run do |config|
 end
 ```
 
-Then run `rake gems:install` (use `sudo` if necessary).
+Then run `rake gems:install`.
 
 For Rails 2.0 or older, a simple require will suffice:
 
