@@ -26,4 +26,4 @@ end
 ```
 
 
-  [code]: https://github.com/mislav/will_paginate/blob/master/lib/will_paginate/view_helpers/link_renderer.rb
+  [code]: https://github.com/mislav/will_paginate/blob/3-0-stable/lib/will_paginate/view_helpers/action_view.rb
