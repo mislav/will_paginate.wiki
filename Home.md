@@ -2,7 +2,7 @@
 
 This is the official home for will_paginate library; a collection of extensions for the database layer that enable paginated queries, and view helpers for popular frameworks that render pagination links. With proper combination of view helpers and CSS styling, the final result can look like this:
 
-[![will_paginate sample rendering](https://img.skitch.com/20110805-dktsa1n8yy32dnsadad8ixg3dq.png)][sample]
+[<img width=431 alt="will_paginate sample rendering" src="https://cloud.githubusercontent.com/assets/887/7012101/d9dff3b8-dcae-11e4-8c33-52f5fa2b615e.png">][sample]
 
 To get started, see [[Installation instructions|installation]].
 
