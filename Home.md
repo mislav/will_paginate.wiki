@@ -44,4 +44,4 @@ Post.where(:published => true).paginate(:page => params[:page]).order('id DESC')
 Post.order('created_at DESC').page(params[:page])
 ```
 
-[sample]: http://mislav.uniqpath.com/will_paginate/
+[sample]: http://mislav.github.io/will_paginate/
