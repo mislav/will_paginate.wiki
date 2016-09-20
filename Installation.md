@@ -2,7 +2,7 @@ To install will_paginate in Rails 3+ or other frameworks:
 
 ``` ruby
 ## Gemfile for Rails 3+, Sinatra, or Merb
-gem 'will_paginate', '~> 3.0.5'
+gem 'will_paginate', '~> 3.1.1'
 ```
 
 Then run `bundle install`. It will automatically hook into Rails or Merb on application boot.
