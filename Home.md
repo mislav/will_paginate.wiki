@@ -34,7 +34,7 @@ end
 WillPaginate.per_page = 10
 ```
 
-## New in Active Record 3
+### New in Active Record 3
 
 ``` ruby
 # paginate in Active Record now returns a Relation
@@ -42,6 +42,27 @@ Post.where(:published => true).paginate(:page => params[:page]).order('id DESC')
 
 # the new, shorter page() method
 Post.order('created_at DESC').page(params[:page])
+```
+
+## Usage in Sinatra
+
+``` ruby
+# classic sinatra app style
+require "sinatra"
+require "will_paginate"
+
+# you can now use `will_paginate` helper in your views
+```
+
+Or:
+
+``` ruby
+require "sinatra/base"
+require "will_paginate/view_helpers/sinatra"
+
+class MyApp < Sinatra::Base
+  register WillPaginate::Sinatra
+end
 ```
 
 [sample]: http://mislav.github.io/will_paginate/
